@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📝 Kalvian To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="animated-bg"></div>
+    <div class="container">
+        <header>
+            <h1>📝 Kalvian To-Do List</h1>
+            <p class="subtitle">Organize your day with style!</p>
+            <button id="theme-toggle" title="Toggle pastel mode">🌙</button>
+        </header>
+        <div id="quote-box"></div>
+        <main>
+            <form id="todo-form">
+                <input type="text" id="todo-input" placeholder="Add a new task..." autocomplete="off" required>
+                <select id="priority-input" title="Priority">
+                    <option value="High">High</option>
+                    <option value="Medium" selected>Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+                <button type="submit">Add</button>
+            </form>
+            <div id="progress-container">
+                <div id="progress-bar"></div>
+                <span id="progress-text"></span>
+            </div>
+            <button id="clear-completed">Clear Completed</button>
+            <ul id="todo-list"></ul>
+        </main>
+    </div>
+    <canvas id="confetti-canvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>
